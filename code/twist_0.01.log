@@ -1,0 +1,35 @@
+branch separation in N coordinate > 3.2784185198746143
+   N -> N    n= 5: True margin 14.965795 0.93959949
+   N -> H0   n= 5: True margin 2.2526766 0.36854198
+  H0 -> H1   n= 1: True margin 0.38826081 0.30787626
+  H1 -> H2   n= 1: True margin 1.3450127 0.64145149
+  H2 -> H3   n= 1: True margin 0.38862956 0.27388676
+  H3 -> H4   n= 1: True margin 1.4324415 0.55783314
+  H4 -> H5   n= 1: True margin 0.49164151 0.27650388
+  H5 -> H6   n= 1: True margin 0.38761611 0.24626939
+  H6 -> H7   n= 1: True margin 1.1452236 0.58491959
+  H7 -> H8   n= 1: True margin 0.38882664 0.27882986
+  H8 -> H9   n= 1: True margin 1.8007059 0.6505971
+  H9 -> H10  n= 1: True margin 0.38868283 0.27672315
+ H10 -> H11  n= 1: True margin 1.5365637 0.54199504
+ H11 -> H12  n= 1: True margin 0.38624512 0.24784137
+ H12 -> H13  n= 1: True margin 0.3886984 0.27589241
+ H13 -> H14  n= 1: True margin 0.82556612 0.53168179
+ H14 -> H15  n= 1: True margin 0.38884707 0.27980557
+ H15 -> H16  n= 1: True margin 1.7341566 0.36986397
+ H16 -> H17  n= 1: True margin 0.38199229 0.19871755
+ H17 -> H18  n= 1: True margin 0.38846762 0.2731494
+ H18 -> H19  n= 1: True margin 0.38823458 0.27676563
+ H19 -> H20  n= 1: True margin 0.38877054 0.27944253
+ H20 -> H21  n= 1: True margin 0.38790787 0.27008663
+ H21 -> H22  n= 1: True margin 0.38876813 0.52848056
+ H22 -> H23  n= 1: True margin 0.38870884 0.27666203
+ H23 -> H24  n= 1: True margin 0.76812962 0.55295165
+ H24 -> H25  n= 1: True margin 0.48246923 0.27616229
+ H25 -> H26  n= 1: True margin 0.38823908 0.26285066
+ H26 -> H27  n= 1: True margin 1.3598813 0.621969
+ H27 -> H28  n= 1: True margin 0.38861591 0.27353319
+ H28 -> H29  n= 1: True margin 1.3707917 0.54416698
+ H29 -> H30  n= 1: True margin 0.48079766 0.2757828
+ H30 -> N    n= 5: True margin 46.685957 0.89986168
+PASS {'kind': 'twist', 'tau': '0.01', 'relations': 33, 'minimum_unstable': 0.3819922939328199, 'minimum_stable': 0.19871755194326954, 'branch_coordinate_lower': 3.2784185198746143, 'short_loop': 5, 'excursion_loop': 40, 'two_shift_iterate': 40, 'uniform_displacement_tolerance_lower': 2.006476929431396e-07}

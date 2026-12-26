@@ -1,0 +1,22 @@
+[
+  {
+    "stem": "twist_0.01",
+    "orbit_norm_upper": 18.929308639296732,
+    "radial_upper_used": "19",
+    "displacement_tolerance_lower": 2.0064769294313975e-07,
+    "anchored_effective_displacement_lower": 1.9932596514825758e-07,
+    "rounded_displacement_tolerance": "2e-7",
+    "rounded_anchored_norm_tolerance": "1e-8",
+    "spectral_radius_bound": "0.999895"
+  },
+  {
+    "stem": "gauss_0.0",
+    "orbit_norm_upper": 25.103514658984256,
+    "radial_upper_used": "26",
+    "displacement_tolerance_lower": 9.325467566304594e-10,
+    "anchored_effective_displacement_lower": 9.221183059772531e-10,
+    "rounded_displacement_tolerance": "9.3e-10",
+    "rounded_anchored_norm_tolerance": "3.5e-11",
+    "spectral_radius_bound": "0.999893"
+  }
+]
