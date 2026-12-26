@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Gaussian fixed",
+    "period": 1,
+    "center": [
+      0.6539760043565761,
+      0.6539760043565761
+    ],
+    "radius": 1e-08,
+    "classification": "sink",
+    "krawczyk_ratio_upper": 2.1025606549342567e-07,
+    "contraction_upper": 1.3079524463499586e-08,
+    "trace_interval": [
+      -1.7056139884378403,
+      -1.7056138916592334
+    ],
+    "det_interval": [
+      0.9940089999999998,
+      0.9940090000000001
+    ],
+    "approx_multipliers": [
+      [
+        -0.8528069700242684,
+        0.5164583931722154
+      ],
+      [
+        -0.8528069700242684,
+        -0.5164583931722154
+      ]
+    ]
+  },
+  {
+    "name": "Gaussian period-three sink",
+    "period": 3,
+    "center": [
+      0.013061285925991543,
+      0.02587684216569497
+    ],
+    "radius": 1e-08,
+    "classification": "sink",
+    "krawczyk_ratio_upper": 8.911487810178741e-07,
+    "contraction_upper": 6.171038902103024e-08,
+    "trace_interval": [
+      0.30700813287192547,
+      0.30700831922806243
+    ],
+    "det_interval": [
+      0.9821344612135421,
+      0.9821344612135431
+    ],
+    "approx_multipliers": [
+      [
+        0.15350411302499645,
+        0.979066365727039
+      ],
+      [
+        0.15350411302499645,
+        -0.979066365727039
+      ]
+    ]
+  },
+  {
+    "name": "Gaussian period-three saddle",
+    "period": 3,
+    "center": [
+      -0.1851424125919574,
+      0.9625548598601266
+    ],
+    "radius": 1e-08,
+    "classification": "saddle",
+    "krawczyk_ratio_upper": 2.989705616053318e-06,
+    "contraction_upper": 8.242693784188407e-07,
+    "trace_interval": [
+      3.9440400004848803,
+      3.9440411732899836
+    ],
+    "det_interval": [
+      0.9821344612135421,
+      0.9821344612135431
+    ],
+    "approx_multipliers": [
+      [
+        0.26710693009052733,
+        0.0
+      ],
+      [
+        3.676933656796848,
+        0.0
+      ]
+    ]
+  },
+  {
+    "name": "Gaussian period-seven saddle",
+    "period": 7,
+    "center": [
+      1.0863985463384118,
+      1.3163530076536905
+    ],
+    "radius": 1e-08,
+    "classification": "saddle",
+    "krawczyk_ratio_upper": 0.0001355779839812912,
+    "contraction_upper": 6.304848315275005e-05,
+    "trace_interval": [
+      3.093112780388243,
+      3.0931292584964036
+    ],
+    "det_interval": [
+      0.9588092525966944,
+      0.9588092525966967
+    ],
+    "approx_multipliers": [
+      [
+        0.3494639565427784,
+        0.0
+      ],
+      [
+        2.7436570628974772,
+        0.0
+      ]
+    ]
+  },
+  {
+    "name": "Twist period-five saddle at 0.01",
+    "period": 5,
+    "center": [
+      -3.035427933154712,
+      2.7018641284831952
+    ],
+    "radius": 1e-08,
+    "classification": "saddle",
+    "krawczyk_ratio_upper": 0.00036717992136186867,
+    "contraction_upper": 1.4917033747119395e-05,
+    "trace_interval": [
+      16.05912606070279,
+      16.059160850380923
+    ],
+    "det_interval": [
+      0.9052869546929779,
+      0.9052869546929883
+    ],
+    "approx_multipliers": [
+      [
+        16.002572115119676,
+        0.0
+      ],
+      [
+        0.056571340418310134,
+        0.0
+      ]
+    ]
+  },
+  {
+    "name": "Twist period-five saddle at 0",
+    "period": 5,
+    "center": [
+      -2.94369136057931,
+      2.7790901658483502
+    ],
+    "radius": 1e-08,
+    "classification": "saddle",
+    "krawczyk_ratio_upper": 0.0003820474110574643,
+    "contraction_upper": 1.3786174287488967e-05,
+    "trace_interval": [
+      16.699651297660417,
+      16.699682194386835
+    ],
+    "det_interval": [
+      0.9999999999999944,
+      1.0000000000000089
+    ],
+    "approx_multipliers": [
+      [
+        16.639569035685806,
+        0.0
+      ],
+      [
+        0.060097710334646726,
+        0.0
+      ]
+    ]
+  }
+]

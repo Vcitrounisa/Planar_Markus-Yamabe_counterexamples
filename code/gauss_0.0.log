@@ -1,0 +1,24 @@
+branch separation in N coordinate > 6.323899066409599
+   N -> N    n= 6: True margin 12.46345 0.72160893
+   N -> H24  n= 6: True margin 2.2529624 0.2974164
+ H24 -> H25  n= 1: True margin 0.38786483 0.2754114
+ H25 -> H26  n= 1: True margin 0.38737724 0.2641904
+ H26 -> H27  n= 1: True margin 0.38712671 0.26451981
+ H27 -> H28  n= 1: True margin 0.61684976 0.26903652
+ H28 -> H29  n= 1: True margin 0.38761849 0.24624602
+ H29 -> H30  n= 1: True margin 15.332791 0.25432892
+ H30 -> H43  n=13: True margin 0.26857028 0.14724812
+ H43 -> H44  n= 1: True margin 0.38876331 0.27999036
+ H44 -> H45  n= 1: True margin 0.38873219 0.27985342
+ H45 -> H46  n= 1: True margin 0.38857164 0.2795928
+ H46 -> H47  n= 1: True margin 0.38865281 0.27976126
+ H47 -> H48  n= 1: True margin 0.38865957 0.31930528
+ H48 -> H49  n= 1: True margin 0.38858601 0.30026364
+ H49 -> H50  n= 1: True margin 0.38865107 0.27955069
+ H50 -> H51  n= 1: True margin 0.38860838 0.4728061
+ H51 -> H52  n= 1: True margin 0.38851253 0.29433928
+ H52 -> H53  n= 1: True margin 0.38860442 0.27925936
+ H53 -> H54  n= 1: True margin 0.38852307 0.47304782
+ H54 -> H55  n= 1: True margin 0.38841182 0.29206049
+ H55 -> N    n= 3: True margin 1.0190043 0.29272228
+PASS {'kind': 'gauss', 'tau': '0.0', 'relations': 22, 'minimum_unstable': 0.26857028461585125, 'minimum_stable': 0.1472481236530919, 'branch_coordinate_lower': 6.323899066409599, 'short_loop': 6, 'excursion_loop': 40, 'two_shift_iterate': 46, 'uniform_displacement_tolerance_lower': 9.325467566304594e-10}

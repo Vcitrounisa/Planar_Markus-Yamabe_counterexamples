@@ -1,0 +1,21 @@
+PASS bracket 0.4 sin1.2 - 2(cos1-cos1.2) > 0 (so [.]_+ = [.])
+PASS alpha lower bound > 0.7245
+PASS alpha <= 2cos1 < 1.0807
+PASS 0 < sin1 - 0.1
+PASS sin1.2 + 0.05(1+cos1) < 1.0091
+PASS trace upper 1.0807 + 1.0091*13/15 < 1.96
+PASS trace lower 0.7245 - 1.0091*2.6 > -1.90
+PASS 2 tan(1/2) > 1.09
+PASS 1.3(2+1/3+2/9) < 3.33
+PASS q(0.1) < 1.0513
+PASS q(2.6) < 2.9402
+PASS 1.0513*2.9402 < 3.1 (so ||Df_0|| < 3.1)
+PASS b = 0.997^2 exactly
+PASS a^2/(2e) < b (nonreal eigenvalues)
+PASS mu_G/k < T = 1.721
+PASS q(mu_G/k) <= q(1.721) < L = 2.18
+PASS h_{5,40} > 0.04173  (e^-5h+e^-40h > 1 at h=0.04173)
+PASS h_{6,40} > 0.03911  (e^-6h+e^-40h > 1 at h=0.03911)
+PASS ln(1.01) > 0.05168 - 0.04173 = 0.00995
+PASS -ln(0.997) > 0.04211 - 0.03911 = 0.003
+PASS 20 analytic constants

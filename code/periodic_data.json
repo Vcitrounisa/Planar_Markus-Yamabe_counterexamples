@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Gaussian fixed",
+    "kind": "gauss",
+    "tau": "0",
+    "period": 1,
+    "center": [
+      0.6539760043565761,
+      0.6539760043565761
+    ],
+    "radius": 1e-08,
+    "classification": "sink"
+  },
+  {
+    "name": "Gaussian period-three sink",
+    "kind": "gauss",
+    "tau": "0",
+    "period": 3,
+    "center": [
+      0.013061285925991543,
+      0.02587684216569497
+    ],
+    "radius": 1e-08,
+    "classification": "sink"
+  },
+  {
+    "name": "Gaussian period-three saddle",
+    "kind": "gauss",
+    "tau": "0",
+    "period": 3,
+    "center": [
+      -0.1851424125919574,
+      0.9625548598601266
+    ],
+    "radius": 1e-08,
+    "classification": "saddle"
+  },
+  {
+    "name": "Gaussian period-seven saddle",
+    "kind": "gauss",
+    "tau": "0",
+    "period": 7,
+    "center": [
+      1.0863985463384118,
+      1.3163530076536905
+    ],
+    "radius": 1e-08,
+    "classification": "saddle"
+  },
+  {
+    "name": "Twist period-five saddle at 0.01",
+    "kind": "twist",
+    "tau": "0.01",
+    "period": 5,
+    "center": [
+      -3.035427933154712,
+      2.7018641284831952
+    ],
+    "radius": 1e-08,
+    "classification": "saddle"
+  },
+  {
+    "name": "Twist period-five saddle at 0",
+    "kind": "twist",
+    "tau": "0",
+    "period": 5,
+    "center": [
+      -2.94369136057931,
+      2.7790901658483502
+    ],
+    "radius": 1e-08,
+    "classification": "saddle"
+  }
+]
