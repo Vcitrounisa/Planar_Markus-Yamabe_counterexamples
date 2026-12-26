@@ -1,0 +1,5 @@
+-r requirements.txt
+# Numerical design
+scipy==1.17.1
+# Figure 1 (also requires a working LaTeX installation)
+matplotlib==3.10.9

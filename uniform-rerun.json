@@ -1,0 +1,8 @@
+{
+  "intervals": 200,
+  "relations": 6600,
+  "minimum_unstable": 0.377239090988241,
+  "minimum_stable": 0.11557510094022992,
+  "branch_lower": 2.810108923921033,
+  "rerun": true
+}
