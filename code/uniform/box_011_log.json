@@ -1,0 +1,277 @@
+{
+  "index": 11,
+  "interval": [
+    "0.00055",
+    "0.0006"
+  ],
+  "ok": true,
+  "branch_lower": 2.8258021881248823,
+  "minimum_unstable": 0.38457657819221275,
+  "minimum_stable": 0.11954270759930306,
+  "relations": [
+    {
+      "source": "N",
+      "target": "N",
+      "steps": 5,
+      "ok": true,
+      "unstable_margin": 15.56342383911309,
+      "stable_margin": 0.9150989453858365
+    },
+    {
+      "source": "N",
+      "target": "H0",
+      "steps": 5,
+      "ok": true,
+      "unstable_margin": 2.596896713181938,
+      "stable_margin": 0.11954270759930306
+    },
+    {
+      "source": "H0",
+      "target": "H1",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.38742825223260063,
+      "stable_margin": 0.25775919534074004
+    },
+    {
+      "source": "H1",
+      "target": "H2",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 1.288746424604162,
+      "stable_margin": 0.6357159431031528
+    },
+    {
+      "source": "H2",
+      "target": "H3",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.3886552668157239,
+      "stable_margin": 0.2738569361072161
+    },
+    {
+      "source": "H3",
+      "target": "H4",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 1.5240337853746218,
+      "stable_margin": 0.5565779194991859
+    },
+    {
+      "source": "H4",
+      "target": "H5",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.5167097044645769,
+      "stable_margin": 0.27724048552486386
+    },
+    {
+      "source": "H5",
+      "target": "H6",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.38655389653668987,
+      "stable_margin": 0.2197743720300309
+    },
+    {
+      "source": "H6",
+      "target": "H7",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 1.0460855684565542,
+      "stable_margin": 0.5518605702759777
+    },
+    {
+      "source": "H7",
+      "target": "H8",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.3887010901017602,
+      "stable_margin": 0.27656049406334143
+    },
+    {
+      "source": "H8",
+      "target": "H9",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 1.8611606703363563,
+      "stable_margin": 0.6438283698238446
+    },
+    {
+      "source": "H9",
+      "target": "H10",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.388695438756736,
+      "stable_margin": 0.2766752229716561
+    },
+    {
+      "source": "H10",
+      "target": "H11",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 1.5665344019660103,
+      "stable_margin": 0.559316916578971
+    },
+    {
+      "source": "H11",
+      "target": "H12",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.38671700171791573,
+      "stable_margin": 0.2515172609938406
+    },
+    {
+      "source": "H12",
+      "target": "H13",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.38881162733966596,
+      "stable_margin": 0.27849752341127004
+    },
+    {
+      "source": "H13",
+      "target": "H14",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 1.1080313413154965,
+      "stable_margin": 0.5318115167350991
+    },
+    {
+      "source": "H14",
+      "target": "H15",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.38870279074585573,
+      "stable_margin": 0.2758158899149317
+    },
+    {
+      "source": "H15",
+      "target": "H16",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 1.7756370265494807,
+      "stable_margin": 0.5836199555931336
+    },
+    {
+      "source": "H16",
+      "target": "H17",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.38457657819221275,
+      "stable_margin": 0.2259904943045574
+    },
+    {
+      "source": "H17",
+      "target": "H18",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.3880088988882963,
+      "stable_margin": 0.26089169543733676
+    },
+    {
+      "source": "H18",
+      "target": "H19",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.38720312483379365,
+      "stable_margin": 0.2591022765751177
+    },
+    {
+      "source": "H19",
+      "target": "H20",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.3882745346854452,
+      "stable_margin": 0.2751739249687057
+    },
+    {
+      "source": "H20",
+      "target": "H21",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.3849538605704203,
+      "stable_margin": 0.22629343808079003
+    },
+    {
+      "source": "H21",
+      "target": "H22",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.5205686855510153,
+      "stable_margin": 0.4295799827194346
+    },
+    {
+      "source": "H22",
+      "target": "H23",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.38868677513521693,
+      "stable_margin": 0.27439220561350336
+    },
+    {
+      "source": "H23",
+      "target": "H24",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 1.4049814931787628,
+      "stable_margin": 0.5326161309746674
+    },
+    {
+      "source": "H24",
+      "target": "H25",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.5112861550628359,
+      "stable_margin": 0.2766283996804488
+    },
+    {
+      "source": "H25",
+      "target": "H26",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.38733825932952,
+      "stable_margin": 0.23831158502856684
+    },
+    {
+      "source": "H26",
+      "target": "H27",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 1.297273810686092,
+      "stable_margin": 0.5984080140390916
+    },
+    {
+      "source": "H27",
+      "target": "H28",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.3886424830792869,
+      "stable_margin": 0.2733998582555455
+    },
+    {
+      "source": "H28",
+      "target": "H29",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 1.468788592480707,
+      "stable_margin": 0.5452780252530552
+    },
+    {
+      "source": "H29",
+      "target": "H30",
+      "steps": 1,
+      "ok": true,
+      "unstable_margin": 0.5106127580099565,
+      "stable_margin": 0.2759647615697361
+    },
+    {
+      "source": "H30",
+      "target": "N",
+      "steps": 5,
+      "ok": true,
+      "unstable_margin": 48.57280782931221,
+      "stable_margin": 0.8235752705272238
+    }
+  ]
+}
