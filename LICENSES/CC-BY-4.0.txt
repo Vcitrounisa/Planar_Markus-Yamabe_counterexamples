@@ -1,0 +1,23 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+SPDX-License-Identifier: CC-BY-4.0
+
+Copyright (c) 2026 Didier Sornette, Giuseppe Petrillo and Vincenzo Citro
+
+The data, certificates, numerical logs and figure listed in LICENSE.md
+are licensed under the Creative Commons Attribution 4.0 International
+Public License, to the extent that copyright and similar rights apply.
+
+License and attribution guidance
+https://creativecommons.org/licenses/by/4.0/
+
+Full legal terms
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+When sharing this material, credit the creators, retain the license notice,
+link to the license and indicate any changes. Include the Zenodo record
+link where practicable.
+
+Suggested attribution
+Didier Sornette, Giuseppe Petrillo and Vincenzo Citro (2026).
+Computational supplement to “Explicit planar Markus–Yamabe counterexamples with certified topological horseshoes”.
+Version 1.0.0. Zenodo. CC BY 4.0.
