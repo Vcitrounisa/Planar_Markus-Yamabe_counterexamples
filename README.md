@@ -77,7 +77,7 @@ Numerical design can give different charts on different systems. Use the archive
 
 ## Citation
 
-Didier Sornette, Giuseppe Petrillo and Vincenzo Citro. Computational supplement to “Explicit planar Markus–Yamabe counterexamples with certified topological horseshoes”. Version 1.0.0. Zenodo. Cite the version-specific DOI shown on the record.
+Didier Sornette, Giuseppe Petrillo and Vincenzo Citro. Computational supplement to “Explicit planar Markus–Yamabe counterexamples with certified topological horseshoes”. Version 1.0.0. GitHub. <https://github.com/Vcitrounisa/Planar_Markus-Yamabe_counterexamples>. Please include the commit identifier of the version used.
 
 ## Licenses
 
